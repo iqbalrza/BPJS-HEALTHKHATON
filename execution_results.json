@@ -1,0 +1,52 @@
+{
+  "scenario1_medical_query": {
+    "query": "Saya penderita diabetes, apakah saya perlu kontrol rutin setiap bulan? Apa yang ditanggung JKN?",
+    "intent": "appointment",
+    "response": "📋 **Analisis untuk permintaan Anda (appointment):**\n\n**Tindakan yang Telah Dilakukan:**\n✅ Janji temu berhasil dibuat:\n   - ID: APT2025112201\n   - Tanggal: 2025-11-25 pukul 10:00\n   - Lokasi: Puskesmas Kecamatan Jakarta Pusat\n   - Dokter: dr. Siti Rahma, Sp.PD\n\n📚 **Informasi JKN terkait:**\n- Pelayanan Obat dan Formularium Nasional: \n        BPJS Kesehatan menjamin obat sesuai Formularium Nasional.\n        Jika obat di luar formularium dipe...\n\nℹ️ Untuk informasi lebih lanjut, hubungi BPJS Care Center 1500 400."
+  },
+  "scenario2_appointment": {
+    "query": "Saya ingin buat janji temu dengan dokter untuk cek kesehatan diabetes saya minggu depan",
+    "intent": "appointment",
+    "response": "📋 **Analisis untuk permintaan Anda (appointment):**\n\n**Tindakan yang Telah Dilakukan:**\n✅ Janji temu berhasil dibuat:\n   - ID: APT2025112201\n   - Tanggal: 2025-11-25 pukul 10:00\n   - Lokasi: Puskesmas Kecamatan Jakarta Pusat\n   - Dokter: dr. Siti Rahma, Sp.PD\n\n📚 **Informasi JKN terkait:**\n- Pelayanan Obat dan Formularium Nasional: \n        BPJS Kesehatan menjamin obat sesuai Formularium Nasional.\n        Jika obat di luar formularium dipe...\n\nℹ️ Untuk informasi lebih lanjut, hubungi BPJS Care Center 1500 400.",
+    "actions": [
+      {
+        "action": "create_appointment",
+        "status": "success",
+        "data": {
+          "appointment_id": "APT2025112201",
+          "member_id": "member001",
+          "facility": "Puskesmas Kecamatan Jakarta Pusat",
+          "doctor": "dr. Siti Rahma, Sp.PD",
+          "date": "2025-11-25",
+          "time": "10:00",
+          "type": "konsultasi_rutin"
+        }
+      }
+    ]
+  },
+  "scenario3_prescription": {
+    "query": "Obat diabetes saya hampir habis, bisakah saya minta resep untuk bulan depan? Apakah ditanggung JKN?",
+    "intent": "appointment",
+    "response": "📋 **Analisis untuk permintaan Anda (appointment):**\n\n**Tindakan yang Telah Dilakukan:**\n✅ Janji temu berhasil dibuat:\n   - ID: APT2025112201\n   - Tanggal: 2025-11-25 pukul 10:00\n   - Lokasi: Puskesmas Kecamatan Jakarta Pusat\n   - Dokter: dr. Siti Rahma, Sp.PD\n\n📚 **Informasi JKN terkait:**\n- Pelayanan Obat dan Formularium Nasional: \n        BPJS Kesehatan menjamin obat sesuai Formularium Nasional.\n        Jika obat di luar formularium dipe...\n\nℹ️ Untuk informasi lebih lanjut, hubungi BPJS Care Center 1500 400.",
+    "actions": [
+      {
+        "action": "create_appointment",
+        "status": "success",
+        "data": {
+          "appointment_id": "APT2025112201",
+          "member_id": "member001",
+          "facility": "Puskesmas Kecamatan Jakarta Pusat",
+          "doctor": "dr. Siti Rahma, Sp.PD",
+          "date": "2025-11-25",
+          "time": "10:00",
+          "type": "konsultasi_rutin"
+        }
+      }
+    ]
+  },
+  "scenario4_family": {
+    "query": "Istri saya punya asma, apakah dia perlu inhaler cadangan? Bagaimana cara klaimnya?",
+    "intent": "appointment",
+    "response": "📋 **Analisis untuk permintaan Anda (appointment):**\n\n**Tindakan yang Telah Dilakukan:**\n✅ Janji temu berhasil dibuat:\n   - ID: APT2025112201\n   - Tanggal: 2025-11-25 pukul 10:00\n   - Lokasi: Puskesmas Kecamatan Jakarta Pusat\n   - Dokter: dr. Siti Rahma, Sp.PD\n\n📚 **Informasi JKN terkait:**\n- Tata Cara Klaim dan Reimbursement JKN: \n        Klaim JKN diajukan oleh fasilitas kesehatan ke BPJS Kesehatan.\n        Reimbursement untuk peserta ber...\n\nℹ️ Untuk informasi lebih lanjut, hubungi BPJS Care Center 1500 400."
+  }
+}

@@ -1,0 +1,11 @@
+# Core LangGraph and LangChain (compatible versions)
+langchain-core==0.3.20
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-openai==0.2.5
+langgraph==0.2.45
+
+# Utilities
+python-dotenv==1.0.0
+pydantic>=2.5.0
+typing-extensions>=4.12.2
